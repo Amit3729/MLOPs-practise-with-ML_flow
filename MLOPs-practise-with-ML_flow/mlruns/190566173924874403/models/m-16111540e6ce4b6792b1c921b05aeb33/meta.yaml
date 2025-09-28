@@ -1,0 +1,10 @@
+artifact_location: /home/amit/Desktop/MLops/MLOPs-practise-with-ML_flow/MLOPs-practise-with-ML_flow/mlruns/190566173924874403/models/m-16111540e6ce4b6792b1c921b05aeb33/artifacts
+creation_timestamp: 1759029374345
+experiment_id: '190566173924874403'
+last_updated_timestamp: 1759029383974
+model_id: m-16111540e6ce4b6792b1c921b05aeb33
+model_type: null
+name: model
+source_run_id: fc9792f07e7a470f89bd727fab8a8014
+status: 2
+status_message: null

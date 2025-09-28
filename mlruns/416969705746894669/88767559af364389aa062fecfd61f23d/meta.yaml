@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/416969705746894669/88767559af364389aa062fecfd61f23d/artifacts
+end_time: 1759032151455
+entry_point_name: ''
+experiment_id: '416969705746894669'
+lifecycle_stage: active
+run_id: 88767559af364389aa062fecfd61f23d
+run_name: casual-steed-331
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759032142831
+status: 3
+tags: []
+user_id: amit

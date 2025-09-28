@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/416969705746894669/models/m-7ad4c0f3827a4a89a459583465bbf35d/artifacts
+creation_timestamp: 1758968116750
+experiment_id: '416969705746894669'
+last_updated_timestamp: 1758968153870
+model_id: m-7ad4c0f3827a4a89a459583465bbf35d
+model_type: ''
+name: Random-Forest-Model
+source_run_id: 7f8dc385a1b043dfafadef7f49507165
+status: 2
+status_message: null

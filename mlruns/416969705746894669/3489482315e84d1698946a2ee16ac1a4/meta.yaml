@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/416969705746894669/3489482315e84d1698946a2ee16ac1a4/artifacts
+end_time: 1758948048935
+entry_point_name: ''
+experiment_id: '416969705746894669'
+lifecycle_stage: active
+run_id: 3489482315e84d1698946a2ee16ac1a4
+run_name: luxuriant-whale-275
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758948003519
+status: 3
+tags: []
+user_id: amit

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/amit/Desktop/MLops/MLOPs-practise-with-ML_flow/mlruns/0/620c52916f5c480c9bb7f60947288930/artifacts
+end_time: 1758944033857
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 620c52916f5c480c9bb7f60947288930
+run_name: big-cub-633
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758944033819
+status: 3
+tags: []
+user_id: amit

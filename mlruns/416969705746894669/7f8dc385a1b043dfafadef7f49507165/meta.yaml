@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/416969705746894669/7f8dc385a1b043dfafadef7f49507165/artifacts
+end_time: 1758968153954
+entry_point_name: ''
+experiment_id: '416969705746894669'
+lifecycle_stage: active
+run_id: 7f8dc385a1b043dfafadef7f49507165
+run_name: fun-lark-88
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758968112958
+status: 3
+tags: []
+user_id: amit

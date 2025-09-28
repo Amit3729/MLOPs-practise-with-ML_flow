@@ -1,0 +1,14 @@
+artifact_uri: /home/amit/Desktop/MLops/MLOPs-practise-with-ML_flow/MLOPs-practise-with-ML_flow/mlruns/190566173924874403/fc9792f07e7a470f89bd727fab8a8014/artifacts
+end_time: 1759029383978
+entry_point_name: ''
+experiment_id: '190566173924874403'
+lifecycle_stage: active
+run_id: fc9792f07e7a470f89bd727fab8a8014
+run_name: sneaky-panda-617
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759029373472
+status: 3
+tags: []
+user_id: Amit3729

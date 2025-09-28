@@ -1,0 +1,14 @@
+artifact_uri: file:///home/amit/Desktop/MLops/MLOPs-practise-with-ML_flow/mlruns/0/078237ea223f4596a4f9607ce73123dd/artifacts
+end_time: 1758945246174
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 078237ea223f4596a4f9607ce73123dd
+run_name: inquisitive-foal-705
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758945242289
+status: 3
+tags: []
+user_id: amit

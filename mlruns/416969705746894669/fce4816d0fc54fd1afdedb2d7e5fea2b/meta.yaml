@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/416969705746894669/fce4816d0fc54fd1afdedb2d7e5fea2b/artifacts
+end_time: 1758947004861
+entry_point_name: ''
+experiment_id: '416969705746894669'
+lifecycle_stage: active
+run_id: fce4816d0fc54fd1afdedb2d7e5fea2b
+run_name: whimsical-cow-692
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758947001312
+status: 3
+tags: []
+user_id: amit

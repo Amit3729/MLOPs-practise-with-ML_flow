@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/416969705746894669/259d9b06863e4f39bdb37a552109594b/artifacts
+end_time: 1759026294746
+entry_point_name: ''
+experiment_id: '416969705746894669'
+lifecycle_stage: active
+run_id: 259d9b06863e4f39bdb37a552109594b
+run_name: exultant-hare-829
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759026286443
+status: 3
+tags: []
+user_id: amit
